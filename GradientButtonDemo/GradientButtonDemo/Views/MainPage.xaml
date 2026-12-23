@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+    Página principal del demo.
+    Muestra un GradientButton centrado con texto, radio de borde y un comando enlazado.
+    El control se declara con el espacio de nombres GradientButtonDemo.Controls.
+-->
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:d="http://xamarin.com/schemas/2014/forms/design"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:controls="clr-namespace:GradientButtonDemo.Controls"
+             mc:Ignorable="d"
+             x:Class="GradientButtonDemo.Views.MainPage">
+
+    <StackLayout>
+        <controls:GradientButton WidthRequest="200"
+                                 HeightRequest="100"
+                                 VerticalOptions="CenterAndExpand"
+                                 HorizontalOptions="Center"
+                                 BorderRadius="25"
+                                 Text="Hello world!"
+                                 Command="{Binding Mensaje}"/>
+    </StackLayout>
+
+</ContentPage>
